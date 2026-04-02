@@ -1,0 +1,4 @@
+version: 1
+display_name: Crossref Literature Miner
+short_description: Agent skill for Crossref-based literature mining, scanning, citation expansion, and export.
+default_prompt: Use Crossref-first workflows for literature mining. Use search/scan/expand/export tools first, and call web abstract fallback only when Crossref abstract is missing and abstract text is explicitly requested.
